@@ -1,0 +1,20 @@
+{
+  "name": "time-management-game",
+  "version": "1.0.0",
+  "description": "A time management game where players estimate task difficulty and completion time",
+  "main": "js/game-engine.js",
+  "scripts": {
+    "start": "npx http-server -p 8000 -o",
+    "dev": "npx http-server -p 8000"
+  },
+  "keywords": [
+    "game",
+    "time-management",
+    "task"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
